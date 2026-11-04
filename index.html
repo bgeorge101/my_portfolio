@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>George B. Portfolio</title>
+    <link rel="stylesheet" type="text/css" href="styles/styles.css" />
+</head>
+<body>
+    <main class="container">
+        <header>
+            <div class="navbar">
+                <div class="theme-switch">
+   			        <input type="checkbox" id="theme-toggle">
+
+		    	    <label for="theme-toggle" class="switch">
+				    <span class="switch-icon sun">☀️</span>
+				    <span class="switch-icon moon">🌙</span>
+				    <span class="slider"></span>
+		    	    </label>
+		        </div>
+                <button class="menu-toggle" id="menu-toggle">
+                    ☰
+                </button>
+                <nav id="nav_items">
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#skills">Skills</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </nav>
+           </div>
+        </header>
+        </div>
+            <section class="section" id="home">
+                <img src="images/neo.jpg" id="home_img" width="40%" />
+                <div id="home_text">
+                    <h1>George Baiye</h1>
+                    <p><strong><em>Etudiant en Informatique</em></strong></p>
+                    <p id="opening">Welcome to my portfolio! I am a passionate computer science student with a strong interest in web development and software engineering. Explore my projects and get in touch!</p>
+                    <button class="btn" id="cv_btn"><a href="docs/George_Baiye.pdf" download="CV_George_Baiye.pdf">Download CV</a></button>
+                    
+                    </button>
+                </div>
+            </section>
+            <section class="section" id="projects">
+                <h2>Projects</h2>
+                <div class="project">
+                    <h3>Portfolio Website</h3>
+                    <p id="project1">Building a responsive portfolio website with modern design and smooth animations.</p>
+                    <button class="btn" id="project_btn"><a href="#projects">View Projects</a></button>
+                </div>
+            </section>
+            <section class="section" id="skills">
+                <h2>Skills</h2>
+                <div class="skills">
+                    <h3>Web Development</h3>
+                    <div id="web">
+                        <button><img src="images/html.png" alt="HTML"  width="30" height="30"/>HTML</button>
+                        <button><img src="images/css.webp" alt="CSS" width="30" height="30"/>CSS</button>
+                        <button><img src="images/js.webp" alt="JavaScript" width="30" height="30"/>JavaScript</button>
+                        <button><img src="images/bootstrap.png" alt="Bootstrap" width="30" height="30"/>Bootstrap</button>
+                        <button><img src="images/php.webp" alt="PHP" width="30" height="30"/>PHP</button>
+                    </div>
+                </div>
+                <div class="skills">
+                    <h3>Programming Languages and Databases</h3>
+                    <div id="programming">
+                        <button><img src="images/python.webp" alt="Python" width="30" height="30"/>Python</button>
+                        <button><img src="images/c.webp" alt="C" width="30" height="30"/>C</button>
+                        <button><img src="images/mysql.png" alt="MySQL" width="30" height="30"/>MySQL</button>
+                        <button><img src="images/rars.png" alt="Assembly" width="30" height="30"/>Assembly RARS</button>
+                    </div>
+                </div>
+                <div class="skills">
+                    <h3>System, Scripting and Tools</h3>
+                    <div id="tools">
+                        <button><img src="images/windows.png" alt="Windows" width="30" height="30"/>Windows</button>
+                        <button><img src="images/linux.webp" alt="Java" width="30" height="30"/>Linux</button>
+                        <button><img src="images/bash.png" alt="Bash" width="30" height="30"/>Bash</button>
+                        <button><img src="images/vscode.webp" alt="VsCode" width="30" height="30"/>VsCode</button>
+                        <button><img src="images/github.webp" alt="Github" width="30" height="30"/>Github</button>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section" id="about">
+                <h2>About Me</h2>
+                <p id="about_me"> I am a computer science student with a passion for technology and innovation. I enjoy learning new programming languages and frameworks, and I am always looking for opportunities to apply my skills in real-world projects.</p>
+            </section>
+            <section class="section" id="contact">
+                <h2>Contact</h2>
+                <form id="contact-form">
+                    <input type="text" placeholder="Your Name" id="name" name="name" required >
+                    <input type="email" placeholder="Your Email" id="email" name="email" required>
+                    <textarea id="message"  placeholder="Your Message" name="message" required></textarea>
+                    <button class="btn" id="submit-btn" type="submit">Send</button>
+                </form>
+            </section>
+            <footer>
+                
+                <p>&copy; 2026 George Baiye. All rights reserved.</p>  
+            </footer> 
+    </main>
+<script src="scripts/script.js"></script>
+</body>
+</html>
+
