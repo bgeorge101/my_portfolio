@@ -83,21 +83,27 @@ header {
 
 .navbar {
     display: grid;
-    grid-template-columns: 1fr auto;
+    grid-template-columns: 1fr 1fr 1fr;
     align-items: center;
     width: 100%;
     padding: 10px 40px;
     box-sizing: border-box;
 }
 
-#nav_items {
+#logo {
     grid-column: 1;
+    justify-self: start;
+    color: white;
+    font-weight: bold;
+}
+
+#nav_items {
+    grid-column: 2;
     justify-self: center;
-    padding:0 50px;
 }
 
 .theme-switch {
-    grid-column: 2;
+    grid-column: 3;
     justify-self: end;
 }
 
@@ -118,6 +124,12 @@ header {
     background: blue;
     border-radius: 10px;
     
+}
+
+.menu-toggle{
+    border-radius: 20px;
+    background: white;
+    padding: 5px 15px;
 }
 
 /*MODE CHANGE*/
@@ -338,12 +350,6 @@ input:checked + .switch .slider {
     font-weight: bold;
 }
 
-.menu-toggle{
-    border-radius: 20px;
-    background: white;
-    padding: 5px 15px;
-}
-
 /* FOOTER */
 
 footer {
@@ -362,17 +368,22 @@ footer p{
 
 /* DARK MODE */
 
-body.dark-mode, body.dark-mode #home h1{
-    background: #121212;
+body.dark-mode, body.dark-mode #home h1, body.dark-mode #nav_items {
+    background: black;
     color: white;
 }
 
 body.dark-mode section , body.dark-mode header, body.dark-mode .btn, body.dark-mode footer, body.dark-mode .project, body.dark-mode .skills 
 {
-    background: #121212;
+    background: black;
     color: white;
     border: 1px solid white;
 
+}
+
+body.dark-mode #nav_items a:hover{
+    background:white;
+    color: black;
 }
 
 
@@ -391,11 +402,17 @@ body.dark-mode section , body.dark-mode header, body.dark-mode .btn, body.dark-m
 
      .navbar {
         display: grid;
-        grid-template-columns: 1fr auto;
+        grid-template-columns: 1fr 1fr 1fr;
         align-items: center;
         padding: 10px 15px;
         position: relative;
 
+    }
+    #logo {
+        grid-column: 2;
+        grid-row: 1;
+        justify-self: center;
+        
     }
 
     .theme-switch {
@@ -405,7 +422,7 @@ body.dark-mode section , body.dark-mode header, body.dark-mode .btn, body.dark-m
     }
 
     .menu-toggle {
-        grid-column: 2;
+        grid-column: 3;
         grid-row: 1;
         justify-self: end;
     }
@@ -419,7 +436,7 @@ body.dark-mode section , body.dark-mode header, body.dark-mode .btn, body.dark-m
         left: auto;
         width: 200px;
         display: none;
-        background-color: #222;
+        background-color: darkblue;
         z-index: 1000;
     }
 
@@ -446,7 +463,7 @@ body.dark-mode section , body.dark-mode header, body.dark-mode .btn, body.dark-m
     }
 
     #nav_items a:hover {
-        background-color: #444;
+        background-color: blue;
     
     }
 
