@@ -23,12 +23,12 @@ const menuToggle = document.getElementById("menu-toggle");
 const navItems = document.getElementById("nav_items");
 const navLinks = document.querySelectorAll("#nav_items a");
 
-// Open and close menu when icon is clicked
+
 menuToggle.addEventListener("click", function () {
     navItems.classList.toggle("active");
 });
 
-// Close menu when a link is selected
+
 navLinks.forEach(link => {
     link.addEventListener("click", function () {
         navItems.classList.remove("active");
