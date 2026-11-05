@@ -35,6 +35,17 @@ navLinks.forEach(link => {
     });
 });
 
+// out side click action 
+
+document.addEventListener("click", function (event){
+    if (
+        navItems.classList.contains("active") &&
+        !navItems.contains(event.target) &&
+        !menuToggle.contains(event.target)
+    ) {
+        navItems.classList.remove("active");
+    }
+});
 
 
 async function loadText(id, file) {
@@ -57,3 +68,4 @@ async function loadText(id, file) {
 loadText("opening", "docs/opening.txt");
 loadText("project1", "docs/project1.txt");
 loadText("about_me", "docs/about.txt");
+
