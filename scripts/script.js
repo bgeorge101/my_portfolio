@@ -47,3 +47,23 @@ document.addEventListener("click", function (event){
     }
 });
 
+async function loadText(id, file) {
+    try {
+        const response = await fetch(file);
+
+        if (!response.ok) {
+            throw new Error("Unable to load " + file);
+        }
+
+        const text = await response.text();
+
+        document.getElementById(id).textContent = text;
+
+    } catch (error) {
+        console.error(error);
+    }
+}
+
+loadText("opening", "docs/opening.txt");
+loadText("project1", "docs/project1.txt");
+loadText("about_me", "docs/about.txt");
