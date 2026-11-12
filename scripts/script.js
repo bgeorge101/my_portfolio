@@ -47,7 +47,7 @@ document.addEventListener("click", function (event){
     }
 });
 
-async function loadText(id, file) {
+/*async function loadText(id, file) {
     try {
         const response = await fetch(file);
 
@@ -66,4 +66,4 @@ async function loadText(id, file) {
 
 loadText("opening", "docs/opening.txt");
 loadText("project1", "docs/project1.txt");
-loadText("about_me", "docs/about.txt");
+loadText("about_me", "docs/about.txt");*/
