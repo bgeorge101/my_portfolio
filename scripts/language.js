@@ -18,7 +18,7 @@ const translations = {
 
         projectTitle: "Portfolio Website",
         projectDescription: "Building a responsive portfolio website with modern design and smooth animations.",
-        viewProjects: "View Projects",
+        viewProjects: "View Project",
 
         webDevelopment: "Web Development",
         programming: "Programming Languages and Databases",
@@ -63,7 +63,7 @@ const translations = {
 
         projectTitle: "Site web portfolio",
         projectDescription: "Création d'un site portfolio responsive avec un design moderne et des animations fluides.",
-        viewProjects: "Voir les projets",
+        viewProjects: "Voir projet",
 
         webDevelopment: "Développement web",
         programming: "Langages de programmation et bases de données",
