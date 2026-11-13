@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -11,115 +12,188 @@
         <header>
             <div class="navbar">
                 <a href="index.html" id="logo">GB Portfolio</a>
-                <div class="theme-switch">
-   			        <input type="checkbox" id="theme-toggle">
 
-		    	    <label for="theme-toggle" class="switch">
-				    <span class="switch-icon sun">☀️</span>
-				    <span class="switch-icon moon">🌙</span>
-				    <span class="slider"></span>
-		    	    </label>
-		        </div>
-                <button class="menu-toggle" id="menu-toggle">
+                <!-- Theme switch -->
+                <div class="theme-switch">
+                    <input type="checkbox" id="theme-toggle">
+                    <label for="theme-toggle" class="switch">
+                        <span class="switch-icon sun">☀️</span>
+                        <span class="switch-icon moon">🌙</span>
+                        <span class="slider"></span>
+                    </label>
+                    <button id="language-toggle" class="language-btn"
+                                    type="button" aria-label="Switch to French">
+                                FR
+                            </button>
+                </div>
+
+                <!-- Mobile menu -->
+                <button class="menu-toggle" id="menu-toggle" type="button">
                     ☰
                 </button>
+
                 <nav id="nav_items">
                     <ul>
-                        <li><a href="index.html">Home</a></li>
-                        <li><a href="#projects">Projects</a></li>
-                        <li><a href="#skills">Skills</a></li>
-                        <li><a href="#about">About</a></li>
-                        <li><a href="#contact">Contact</a></li>
+                        <li><a href="index.html" data-translate="home">Home</a></li>
+                        <li><a href="#projects" data-translate="projects">Projects</a></li>
+                        <li><a href="#skills" data-translate="skills">Skills</a></li>
+                        <li><a href="#about" data-translate="about">About</a></li>
+                        <li><a href="#contact" data-translate="contact">Contact</a></li>
+
                     </ul>
                 </nav>
-           </div>
+            </div>
         </header>
-        </div>
-            <section class="section" id="home">
-                <img src="images/neo.jpg" id="home_img" width="40%" />
-                <div id="home_text">
-                    <h1>George Baiye</h1>
-                    <p><strong><em>Etudiant en Informatique</em></strong></p>
-                    <p id="opening">
-                        Hi, I'm a Computer Science student with a curiosity for technology and a passion for creating things with it. 
-                        My journey into tech came about through an unexpected turn in life, but what started as a new direction has grown
-                         into a genuine interest in exploring, learning, and building digital experiences.<br><br>
-                        I'm currently learning, experimenting, and turning ideas into projects, one step at a time.
-                    </p>
-                    <button class="btn" id="cv_btn"><a href="docs/CV George_Baiye.pdf" download="CV_George_Baiye.pdf">Download CV</a></button>
-                    
-                    </button>
-                </div>
-            </section>
-            <section class="section" id="projects">
-                <h2>Projects</h2>
-                <div class="project">
-                    <h3>Portfolio Website</h3>
-                    <p id="project1">Building a responsive portfolio website with modern design and smooth animations.</p>
-                    <button class="btn" id="project_btn"><a href="https://github.com/bgeorge101/my_portfolio" target="_blank">View Projects</a></button>
-                </div>
-            </section>
-            <section class="section" id="skills">
-                <h2>Skills</h2>
-                <div class="skills">
-                    <h3>Web Development</h3>
-                    <div id="web">
-                        <button><img src="images/html.png" alt="HTML"  width="30" height="30"/>HTML</button>
-                        <button><img src="images/css.webp" alt="CSS" width="30" height="30"/>CSS</button>
-                        <button><img src="images/js.webp" alt="JavaScript" width="30" height="30"/>JavaScript</button>
-                        <button><img src="images/bootstrap.png" alt="Bootstrap" width="30" height="30"/>Bootstrap</button>
-                        <button><img src="images/php.webp" alt="PHP" width="30" height="30"/>PHP</button>
-                    </div>
-                </div>
-                <div class="skills">
-                    <h3>Programming Languages and Databases</h3>
-                    <div id="programming">
-                        <button><img src="images/python.webp" alt="Python" width="30" height="30"/>Python</button>
-                        <button><img src="images/c.webp" alt="C" width="30" height="30"/>C</button>
-                        <button><img src="images/mysql.png" alt="MySQL" width="30" height="30"/>MySQL</button>
-                        <button><img src="images/rars.png" alt="Assembly" width="30" height="30"/>Assembly RARS</button>
-                    </div>
-                </div>
-                <div class="skills">
-                    <h3>System, Scripting and Tools</h3>
-                    <div id="tools">
-                        <button><img src="images/windows.png" alt="Windows" width="30" height="30"/>Windows</button>
-                        <button><img src="images/linux.webp" alt="Java" width="30" height="30"/>Linux</button>
-                        <button><img src="images/bash.png" alt="Bash" width="30" height="30"/>Bash</button>
-                        <button><img src="images/vscode.webp" alt="VsCode" width="30" height="30"/>VsCode</button>
-                        <button><img src="images/github.webp" alt="Github" width="30" height="30"/>Github</button>
-                    </div>
-                </div>
-            </section>
 
-            <section class="section" id="about">
-                <h2>About Me</h2>
-                <p id="about_me">My journey into technology took an unexpected turn. I was originally an undergraduate student 
-                    studying Microbiology when war broke out in my home country, forcing me to leave and start over in France.<br>
-                    <br>Determined to continue my education, I joined the DU RESPE program at Sorbonne University, a program supporting 
-                    exiled individuals in pursuing higher education. After successfully completing the program in 2025, I started my 
-                    Bachelor's degree in Computer Science and currently in my second year.<br><br>I have always been fascinated by 
-                    what computers make possible, from games and films to websites and digital experiences. Today, I am pursuing 
-                    that fascination through learning, building, and exploring the world of technology.<br><br>My path may not have been 
-                    conventional, but it has taught me resilience, adaptability, and the value of perseverance. I am here with curiosity,
-                     determination, and a genuine desire to create.
+        <!-- HOME -->
+        <section class="section" id="home">
+            <img src="images/neo.jpg" id="home_img"
+                 width="40%" alt="George Baiye" />
+
+            <div id="home_text">
+                <h1>George Baiye</h1>
+
+                <p id="opening" data-translate="opening">
+                    Hi, I'm a Computer Science student with a curiosity for technology
+                    and a passion for creating things with it.
+                    My journey into tech came about through an unexpected turn in life,
+                    but what started as a new direction has grown into a genuine interest
+                    in exploring, learning, and building digital experiences.
+                    <br><br>
+                    I am looking for a first time internship experience of minimum 2 months allowing me to develop my skills in the field of information technology.
+                    <br><br>
+                    I'm currently learning, experimenting, and turning ideas into
+                    projects, one step at a time.
                 </p>
-            </section>
-            <section class="section" id="contact">
-                <h2>Contact</h2>
-                <form id="contact-form">
-                    <input type="text" placeholder="Your Name" id="name" name="name" required >
-                    <input type="email" placeholder="Your Email" id="email" name="email" required>
-                    <textarea id="message"  placeholder="Your Message" name="message" required></textarea>
-                    <button class="btn" id="submit-btn" type="submit">Send</button>
-                </form>
-            </section>
-            <footer>
-                
-                <p>&copy; 2026 George Baiye. All rights reserved.</p>  
-            </footer> 
+
+                <button class="btn" id="cv_btn">
+                    <a href="docs/CV George_Baiye.pdf"
+                       download="CV_George_Baiye.pdf"
+                       data-translate="downloadCV">Download CV</a>
+                </button>
+            </div>
+        </section>
+
+        <!-- PROJECTS -->
+        <section class="section" id="projects">
+            <h2 data-translate="projects">Projects</h2>
+
+            <div class="project">
+                <h3 data-translate="projectTitle">Portfolio Website</h3>
+
+                <p id="project1" data-translate="projectDescription">
+                    Building a responsive portfolio website with modern design
+                    and smooth animations.
+                </p>
+
+                <button class="btn" id="project_btn">
+                    <a href="https://github.com/bgeorge101/my_portfolio"
+                       target="_blank" rel="noopener noreferrer"
+                       data-translate="viewProjects">View Projects</a>
+                </button>
+            </div>
+        </section>
+
+        <!-- SKILLS -->
+        <section class="section" id="skills">
+            <h2 data-translate="skills">Skills</h2>
+
+            <div class="skills">
+                <h3 data-translate="webDevelopment">Web Development</h3>
+
+                <div id="web">
+                    <button><img src="images/html.png" alt="HTML" width="30" height="30"/>HTML</button>
+                    <button><img src="images/css.webp" alt="CSS" width="30" height="30"/>CSS</button>
+                    <button><img src="images/js.webp" alt="JavaScript" width="30" height="30"/>JavaScript</button>
+                    <button><img src="images/bootstrap.png" alt="Bootstrap" width="30" height="30"/>Bootstrap</button>
+                    <button><img src="images/php.webp" alt="PHP" width="30" height="30"/>PHP</button>
+                </div>
+            </div>
+
+            <div class="skills">
+                <h3 data-translate="programming">Programming Languages and Databases</h3>
+
+                <div id="programming">
+                    <button><img src="images/python.webp" alt="Python" width="30" height="30"/>Python</button>
+                    <button><img src="images/c.webp" alt="C" width="30" height="30"/>C</button>
+                    <button><img src="images/mysql.png" alt="MySQL" width="30" height="30"/>MySQL</button>
+                    <button><img src="images/rars.png" alt="Assembly" width="30" height="30"/>Assembly RARS</button>
+                </div>
+            </div>
+
+            <div class="skills">
+                <h3 data-translate="systems">Systems, Scripting and Tools</h3>
+
+                <div id="tools">
+                    <button><img src="images/windows.png" alt="Windows" width="30" height="30"/>Windows</button>
+                    <button><img src="images/linux.webp" alt="Linux" width="30" height="30"/>Linux</button>
+                    <button><img src="images/bash.png" alt="Bash" width="30" height="30"/>Bash</button>
+                    <button><img src="images/vscode.webp" alt="VS Code" width="30" height="30"/>VS Code</button>
+                    <button><img src="images/github.webp" alt="GitHub" width="30" height="30"/>GitHub</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT -->
+        <section class="section" id="about">
+            <h2 data-translate="aboutTitle">About Me</h2>
+
+            <p id="about_me" data-translate="aboutText">
+                My journey into technology took an unexpected turn. I was originally
+                an undergraduate student studying Microbiology when war broke out in
+                my home country, forcing me to leave and start over in France.
+
+                <br><br>
+                Determined to continue my education, I joined the DU RESPE program
+                at Sorbonne University, a program supporting exiled individuals in
+                pursuing higher education. After successfully completing the program
+                in 2025, I started my Bachelor's degree in Computer Science and am
+                currently in my second year.
+
+                <br><br>
+                I have always been fascinated by what computers make possible,
+                from games and films to websites and digital experiences. Today,
+                I am pursuing that fascination through learning, building, and
+                exploring the world of technology.
+
+                <br><br>
+                My path may not have been conventional, but it has taught me
+                resilience, adaptability, and the value of perseverance.
+                I am here with curiosity, determination, and a genuine desire to create.
+            </p>
+        </section>
+
+        <!-- CONTACT -->
+        <section class="section" id="contact">
+            <h2 data-translate="contact">Contact</h2>
+
+            <form id="contact-form">
+                <input type="text" placeholder="Your Name"
+                       id="name" name="name" required
+                       data-translate-placeholder="namePlaceholder">
+
+                <input type="email" placeholder="Your Email"
+                       id="email" name="email" required
+                       data-translate-placeholder="emailPlaceholder">
+
+                <textarea id="message" placeholder="Your Message"
+                          name="message" required
+                          data-translate-placeholder="messagePlaceholder"></textarea>
+
+                <button class="btn" id="submit-btn" type="submit"
+                        data-translate="send">Send</button>
+            </form>
+        </section>
+
+        <!-- FOOTER -->
+        <footer>
+            <p data-translate="footer">
+                &copy; 2026 George Baiye. All rights reserved.
+            </p>
+        </footer>
     </main>
-<script src="scripts/script.js"></script>
+
+    <script src="scripts/script.js"></script>
+    <script src="scripts/language.js"></script>
 </body>
 </html>
-
