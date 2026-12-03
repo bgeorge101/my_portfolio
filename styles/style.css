@@ -90,7 +90,7 @@ li {
 }
 
 section {
-    scroll-margin-top: 50px;  /* to account for the fixed header  when scrolling to sections */
+    scroll-margin-top: 70px;  /* to account for the fixed header  when scrolling to sections */
     background: whitesmoke;
 }
 
