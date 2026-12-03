@@ -6,21 +6,13 @@
     display: flex;
     align-items: center;
 }
-/* THEME SWITCH */
-
-.theme-switch {
-    position: relative;
-    padding-left: 0;
-    display: flex;
-    align-items: center;
-}
 
 .theme-switch .form-check-input {
     width: 65px;
     height: 32px;
     margin: 0;
     cursor: pointer;
-    background-color: #ddd;
+    background-color: lightgray;
     border: none;
     box-shadow: none;
     background-image: none;
@@ -28,7 +20,7 @@
     transition: background-color 0.3s;
 }
 
-/* Sliding circle */
+/* Slide */
 .theme-switch .form-check-input::before {
     content: "";
     position: absolute;
@@ -41,7 +33,7 @@
     transition: transform 0.3s;
 }
 
-/* Move slider */
+/* Move slide */
 .theme-switch .form-check-input:checked::before {
     transform: translateX(33px);
 }
@@ -64,17 +56,17 @@
 
 
 
-/* styling my elements styling my elements  styling my elements  styling my elements  styling my elements  */
+/* styling my elements styling my elements styling my elements  styling my elements  styling my elements  */
 
-html, body {
-    margin: 0;
-    padding: 0;
-    font-family: Helvetica, sans-serif;
+html {
     scroll-behavior: smooth;
 }
 
-#main-content {
-    padding-top: 50px; 
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Inter',sans-serif; 
+    font-weight: 400;
 }
 
 header {
@@ -84,174 +76,37 @@ header {
     width: 100%;
     background: darkblue;
     box-shadow: 0 2px 4px black;
-    z-index: 1;
     border-bottom: 2px solid darkred;
-    
+    font-weight: 500;
+
 }
 
-section {
-    scroll-margin-top: 50px;
-    background: whitesmoke;
-}
-
-.col-12, .welcome{
-    background:white;
-}
-
-.dp{
-    object-fit: contain;
-    border-bottom-left-radius: 30%;
-    border-top-right-radius: 30%;
-   
-}
-
-li{
+li {
     text-transform: uppercase;
 }
 
-#submit-btn{
-    width: 50%;
-    align-self: center;
+#main-content {
+    padding-top: 50px; /* to bring content down below fixed header */
 }
 
-footer {
-    background: darkblue;
-    color: white;
-    padding: 20px 0;
-    text-align: center;
+section {
+    scroll-margin-top: 50px;  /* to account for the fixed header  when scrolling to sections */
+    background: whitesmoke;
 }
 
-#submit-btn,#download-cv-btn,#project-btn {
-    background: darkblue;
-    color: white;
-}
-
-#submit-btn:hover {
-    background:blue;
-    color: white;
-   
-}
-
-#download-cv-btn:hover {
-    background:blue;
-    color: white;
-   
-}
-
-#project-btn:hover {
-    background:blue;
-    color: white;
-   
-}
-
-.nav-item a:hover{
-    background: blue;
-    color: white;
-    border-radius: 10px;
-    transition: 0.1s;
-}
-
-.heading{
-    color: darkred;
-    
-}
-
-
-.theme-switch .form-check-input {
-    width: 65px;
-    height: 32px;
-    margin: 0;
-    cursor: pointer;
-    background-color: #ddd;
-    border: none;
-    box-shadow: none;
-    background-image: none;
-    position: relative;
-    transition: background-color 0.3s;
-}
-
-/* Sliding circle */
-.theme-switch .form-check-input::before {
-    content: "";
-    position: absolute;
-    width: 26px;
-    height: 26px;
-    top: 3px;
-    left: 3px;
+.col-12,
+.welcome {
     background: white;
-    border-radius: 50%;
-    transition: transform 0.3s;
 }
 
-/* Move slider */
-.theme-switch .form-check-input:checked::before {
-    transform: translateX(33px);
-}
-
-/* Icons */
-.theme-switch .form-check-label {
-    position: absolute;
-    inset: 0;
-    width: 65px;
-    display: flex;
-    align-items: center;
-    justify-content: space-around;
-    pointer-events: none;
-    font-size: 13px;
-}
-
-.theme-switch .mode {
-    z-index: 1;
-}
-
-
-
-/* styling my elements styling my elements  styling my elements  styling my elements  styling my elements  */
-
-html, body {
-    margin: 0;
-    padding: 0;
-    font-family: Helvetica, sans-serif;
-    scroll-behavior: smooth;
-}
-
-#main-content {
-    padding-top: 50px; 
-}
-
-header {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    background: darkblue;
-    box-shadow: 0 2px 4px black;
-    z-index: 1;
-    border-bottom: 2px solid darkred;
-    
-}
-
-section {
-    scroll-margin-top: 50px;
-    background: whitesmoke;
-}
-
-.col-12, .welcome{
-    background:white;
-}
-
-.dp{
-    object-fit: contain;
+.dp {
+    object-fit: contain; 
     border-bottom-left-radius: 30%;
     border-top-right-radius: 30%;
-   
+
 }
 
-li{
-    text-transform: uppercase;
-}
-
-#submit-btn{
+#submit-btn {
     width: 50%;
     align-self: center;
 }
@@ -261,40 +116,119 @@ footer {
     color: white;
     padding: 20px 0;
     text-align: center;
+    border-top: 2px solid darkred;
+    box-shadow: 0 -2px 4px black;
 }
 
-#submit-btn,#download-cv-btn,#project-btn {
+#submit-btn,
+#download-cv-btn,
+#project-btn {
     background: darkblue;
     color: white;
 }
 
 #submit-btn:hover {
-    background:blue;
+    background: blue;
     color: white;
-   
+
 }
 
 #download-cv-btn:hover {
-    background:blue;
+    background: blue;
     color: white;
-   
+
 }
 
 #project-btn:hover {
-    background:blue;
+    background: blue;
     color: white;
-   
+
 }
 
-.nav-item a:hover{
+.nav-item a:hover {
     background: blue;
     color: white;
     border-radius: 10px;
-    transition: 0.1s;
 }
 
-.heading{
+h1 {
     color: darkred;
+    font-family: 'Manrope',sans-serif; 
+    font-weight: 800;
+
+}
+h2{
+    color: darkred;
+    font-family: 'Manrope',sans-serif; 
+    font-weight: 700;
+
+}
+
+h3 {
+    font-family: 'Manrope',sans-serif; 
+    font-weight: 500;
+
+}
+
+
+/* Dark Mode Styling  Dark Mode Styling  Dark Mode Styling  */
+
+body.dark-mode {
+    background-color: black;
+    color: white;
+}
+
+body.dark-mode header {
+    background-color: black;
+    border-bottom: 1px solid whitesmoke;
+}
+
+body.dark-mode .nav-item a:hover {
+    background-color: gray;
+    color: black;
     
 }
 
+body.dark-mode section {
+    background-color: black;
+    border-color: whitesmoke;
+}
+
+body.dark-mode .col-12,
+body.dark-mode .welcome {
+    background-color: black;
+    color: white;
+}
+
+
+body.dark-mode .heading {
+    color: white;
+}
+
+body.dark-mode p {
+    color: white;
+}
+
+body.dark-mode #submit-btn,
+body.dark-mode #download-cv-btn,
+body.dark-mode #project-btn {
+    background-color: black;
+    color: white;
+    border-color: whitesmoke;
+}
+
+body.dark-mode #submit-btn:hover,
+body.dark-mode #download-cv-btn:hover,
+body.dark-mode #project-btn:hover {
+    background-color: gray;
+}
+
+body.dark-mode .btn{    
+    color: white;
+}
+
+body.dark-mode footer {
+    background-color: black;
+    color: white;
+    border-top: 1px solid whitesmoke;
+}

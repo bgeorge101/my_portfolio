@@ -1,69 +1,66 @@
-const toggle = document.getElementById("theme-toggle");
+
+// Theme toggle
+const toggle = document.getElementById("switchCheck");
 
 // Load saved theme
-if (localStorage.getItem("theme") === "dark") {
-    toggle.checked = true;
-    document.body.classList.add("dark-mode");
+if (toggle) {
+    const savedTheme = localStorage.getItem("theme");
+
+    if (savedTheme === "dark") {
+        toggle.checked = true;
+        document.body.classList.add("dark-mode");
+    }
+
+    // Switch theme
+    toggle.addEventListener("change", () => {
+        if (toggle.checked) {
+            document.body.classList.add("dark-mode");
+            localStorage.setItem("theme", "dark");
+        } else {
+            document.body.classList.remove("dark-mode");
+            localStorage.setItem("theme", "light");
+        }
+    });
 }
 
-// Switch theme
-toggle.addEventListener("change", () => {
-    if (toggle.checked) {
-        document.body.classList.add("dark-mode");
-        localStorage.setItem("theme", "dark");
-    } else {
-        document.body.classList.remove("dark-mode");
-        localStorage.setItem("theme", "light");
-    }
-});
 
 
+// Bootstrap mobile navigation
 
-const menuToggle = document.getElementById("menu-toggle");
-const navItems = document.getElementById("nav_items");
-const navLinks = document.querySelectorAll("#nav_items a");
+const navItems = document.getElementById("navbarSupportedContent");
+const menuToggle = document.querySelector(".navbar-toggler");
 
+if (navItems && menuToggle) {
 
-menuToggle.addEventListener("click", function () {
-    navItems.classList.toggle("active");
-});
-
-
-navLinks.forEach(link => {
-    link.addEventListener("click", function () {
-        navItems.classList.remove("active");
+    // Get Bootstrap Collapse instance
+    const bsCollapse = bootstrap.Collapse.getOrCreateInstance(navItems, {
+        toggle: false
     });
-});
 
-// out side click action 
+    // Close menu when clicking a navigation link
+    navItems.addEventListener("click", function (event) {
 
-document.addEventListener("click", function (event){
-    if (
-        navItems.classList.contains("active") &&
-        !navItems.contains(event.target) &&
-        !menuToggle.contains(event.target)
-    ) {
-        navItems.classList.remove("active");
-    }
-});
+        const link = event.target.closest(".nav-link");
 
-/*async function loadText(id, file) {
-    try {
-        const response = await fetch(file);
-
-        if (!response.ok) {
-            throw new Error("Unable to load " + file);
+        if (link) {
+            bsCollapse.hide();
         }
 
-        const text = await response.text();
+    });
 
-        document.getElementById(id).textContent = text;
+    // Close menu when clicking outside
+    document.addEventListener("click", function (event) {
 
-    } catch (error) {
-        console.error(error);
-    }
+        const isMenuOpen = navItems.classList.contains("show");
+
+        if (
+            isMenuOpen &&
+            !navItems.contains(event.target) &&
+            !menuToggle.contains(event.target)
+        ) {
+            bsCollapse.hide();
+        }
+
+    });
+
 }
-
-loadText("opening", "docs/opening.txt");
-loadText("project1", "docs/project1.txt");
-loadText("about_me", "docs/about.txt");*/

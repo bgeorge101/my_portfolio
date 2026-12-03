@@ -1,4 +1,4 @@
-<!DOCTYPE html> 
+<!DOCTYPE html>
 <html lang="en">
 
 <head>
@@ -7,6 +7,10 @@
     <title>GB Portfolio</title>
     <link rel="stylesheet" type="text/css" href="css/bootstrap.min.css">
     <link rel="stylesheet" type="text/css" href="styles/style.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 </head>
 
 <body>
@@ -31,7 +35,7 @@
 
                 <div class="collapse navbar-collapse justify-content-center" id="navbarSupportedContent">
 
-                    <ul class="navbar-nav mb-2 mb-lg-0 mt-3 mt-lg-0 text-end text-lg-center ">
+                    <ul class="navbar-nav mb-3 mb-lg-0 mt-3 mt-lg-0 text-end text-lg-center ">
 
                         <li class="nav-item">
                             <a href="index.html" class="nav-link text-white ">Accueil</a>
@@ -59,17 +63,20 @@
 
             </div>
 
-            <div class="d-flex justify-content-center justify-content-lg-end">
-                <div class="form-check form-switch theme-switch">
-                    <input class="form-check-input" type="checkbox" role="switch" id="switchCheckDefault">
+            <!-- Optional-->
 
-                    <label class="form-check-label" for="switchCheckDefault">
+            <div class="justify-content-lg-end">
+                <div class="form-check form-switch theme-switch">
+                    <input class="form-check-input" type="checkbox" role="switch" id="switchCheck">
+
+                    <label class="form-check-label" for="switchCheck">
                         <span class="mode normal">☀️</span>
                         <span class="mode dark">🌙</span>
                     </label>
                 </div>
             </div>
 
+            <!----------------------------------------end------------------------------------------------------>
         </nav>
 
     </header>
@@ -101,7 +108,7 @@
 
                 </p>
                 <button class="btn" id="download-cv-btn">
-                    <a href="docs/CV George_Baiye.pdf" download="CV_George_Baiye.pdf"
+                    <a href="docs/CV_George_Baiye.pdf" download="George_BaiyeCV.pdf"
                         class="text-decoration-none text-white">
 
                         Télécharger le CV
@@ -115,12 +122,14 @@
         <section class="row border rounded m-4 p-4 text-center" id="projects">
             <h2 class="heading">Projets</h2>
 
-            <div class="col-12 border rounded m-2 p-2">
-                <h4>Site Web Portfolio</h4>
-                <p>Création d'un site portfolio responsive avec un design moderne et des animations fluides.</p>
+            <div class="col-12 border rounded p-3">
+                <h3>Site Web Portfolio</h3>
+                <p>
+                    Création d'un site portfolio responsive avec un design moderne et des animations fluides.
+                </p>
                 <button class="btn" id="project-btn">
-                    <a href="github.com" target="_blank" class="text-white text-decoration-none">
-                        Voir Projets
+                    <a href="https://github.com/bgeorge101/my_portfolio" rel="noopener noreferrer" target="_blank" class="text-white text-decoration-none">
+                        Voir Projet Sur GitHub
                     </a>
 
                 </button>
@@ -136,114 +145,114 @@
 
             <!-- Web Development -->
 
-            <div class="col-12 skills border rounded mb-5 p-3">
+            <div class="col-12  border rounded mb-5">
 
-                <h3>
+                <h3 class="pt-2">
                     Développement Web
                 </h3>
 
-                <div class="d-flex flex-wrap gap-3">
+                <div class="gap-3 p-3">
 
-                    <button class="btn skill-btn border">
+                    <button class="btn  border">
                         <img src="images/html.png" alt="HTML" width="30" height="30">
                         HTML
                     </button>
 
-                    <button class="btn skill-btn border">
+                    <button class="btn  border">
                         <img src="images/css.webp" alt="CSS" width="30" height="30">
                         CSS
                     </button>
 
-                    <button class="btn skill-btn border">
+                    <button class="btn  border">
                         <img src="images/js.webp" alt="JavaScript" width="30" height="30">
                         JavaScript
                     </button>
 
-                    <button class="btn skill-btn border">
+                    <button class="btn  border">
                         <img src="images/bootstrap.png" alt="Bootstrap" width="30" height="30">
                         Bootstrap
                     </button>
 
-                    <button class="btn skill-btn border">
+                    <button class="btn  border">
                         <img src="images/php.webp" alt="PHP" width="30" height="30">
                         PHP
                     </button>
 
-                </div>
+                </div> 
 
             </div>
 
             <!-- Programming Languages and Databases -->
 
-            <div class="col-12 skills border rounded mb-5">
-                <div class="skill-card p-3">
+            <div class="col-12  border rounded mb-5">
 
-                    <h3>Langages de Programmation et Bases de Données</h3>
 
-                    <div class="d-flex flex-wrap gap-3">
+                <h3 class="pt-2">Langages de Programmation et Bases de Données</h3>
 
-                        <button class="btn skill-btn border">
-                            <img src="images/python.webp" alt="Python" width="30" height="30">
-                            Python
-                        </button>
+                <div class="gap-3 p-3">
 
-                        <button class="btn skill-btn border">
-                            <img src="images/c.webp" alt="C" class="skill-icon" width="30" height="30">
-                            C
-                        </button>
+                    <button class="btn  border">
+                        <img src="images/python.webp" alt="Python" width="30" height="30">
+                        Python
+                    </button>
 
-                        <button class="btn skill-btn border">
-                            <img src="images/mysql.png" alt="MySQL" width="30" height="30">
-                            MySQL
-                        </button>
+                    <button class="btn  border">
+                        <img src="images/c.webp" alt="C" width="30" height="30">
+                        C
+                    </button>
 
-                        <button class="btn skill-btn border">
-                            <img src="images/rars.png" alt="Assembly" width="30" height="30">
-                            Assembly RARS
-                        </button>
+                    <button class="btn  border">
+                        <img src="images/mysql.png" alt="MySQL" width="30" height="30">
+                        MySQL
+                    </button>
 
-                    </div>
+                    <button class="btn  border">
+                        <img src="images/rars.png" alt="Assembly" width="30" height="30">
+                        Assembly RARS
+                    </button>
+
                 </div>
+
             </div>
 
             <!-- Systems, Scripting and Tools -->
 
-            <div class="col-12 skills border rounded mb-5">
-                <div class="skill-card p-3">
+            <div class="col-12  border rounded mb-5">
 
-                    <h3>
-                        Systèmes, Scripting et Outils
-                    </h3>
 
-                    <div class="d-flex flex-wrap gap-3">
+                <h3 class="pt-2">
+                    Systèmes, Scripting et Outils
+                </h3>
 
-                        <button class="btn skill-btn border">
-                            <img src="images/windows.png" alt="Windows" width="30" height="30">
-                            Windows
-                        </button>
+                <div class="gap-3 p-3">
 
-                        <button class="btn skill-btn border">
-                            <img src="images/linux.webp" alt="Linux" width="30" height="30">
-                            Linux
-                        </button>
+                    <button class="btn  border">
+                        <img src="images/windows.png" alt="Windows" width="30" height="30">
+                        Windows
+                    </button>
 
-                        <button class="btn skill-btn border">
-                            <img src="images/bash.png" alt="Bash" width="30" height="30">
-                            Bash
-                        </button>
+                    <button class="btn  border">
+                        <img src="images/linux.webp" alt="Linux" width="30" height="30">
+                        Linux
+                    </button>
 
-                        <button class="btn skill-btn border">
-                            <img src="images/vscode.webp" alt="VS Code" width="30" height="30">
-                            VS Code
-                        </button>
+                    <button class="btn  border">
+                        <img src="images/bash.png" alt="Bash" width="30" height="30">
+                        Bash
+                    </button>
 
-                        <button class="btn skill-btn border">
-                            <img src="images/github.webp" alt="GitHub" width="30" height="30">
-                            GitHub
-                        </button>
+                    <button class="btn  border">
+                        <img src="images/vscode.webp" alt="VS Code" width="30" height="30">
+                        VS Code
+                    </button>
 
-                    </div>
+                    <button class="btn  border">
+                        <img src="images/github.webp" alt="GitHub" width="30" height="30">
+                        GitHub
+                    </button>
+
                 </div>
+
             </div>
 
         </section>
@@ -257,7 +266,7 @@
 
             <div class="col-12 border rounded mb-5 p-3">
 
-                <p id="about_me" data-translate="aboutText">
+                <p id="about-me">
                     Mon parcours dans le domaine de la technologie a pris un tournant inattendu.
                     J'étais initialement étudiant en licence de microbiologie lorsque la guerre
                     a éclaté dans mon pays d'origine, m'obligeant à partir et à recommencer ma vie en France.<br>
@@ -291,13 +300,13 @@
 
                 <form id="contact-form" class="d-flex flex-column gap-3">
 
-                    <input type="text" class="form-control" placeholder="Your Name" id="name" name="name" required
+                    <input type="text" class="form-control" placeholder="Votre Nom et Prénom" id="name" name="name" required
                         data-translate-placeholder="namePlaceholder">
 
-                    <input type="email" class="form-control" placeholder="Your Email" id="email" name="email" required
+                    <input type="email" class="form-control" placeholder="Votre Email" id="email" name="email" required
                         data-translate-placeholder="emailPlaceholder">
 
-                    <textarea class="form-control" id="message" placeholder="Your Message" name="message" rows="10"
+                    <textarea class="form-control" id="message" placeholder="Ecrivez votre message ici..." name="message" rows="10"
                         required data-translate-placeholder="messagePlaceholder"></textarea>
 
                     <button class="btn" id="submit-btn" type="submit">
@@ -316,8 +325,9 @@
 
     </footer>
 
-    <script src="scripts/script.js"></script>
+    
     <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="scripts/script.js"></script>
 </body>
 
 </html>
