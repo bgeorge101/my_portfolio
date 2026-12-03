@@ -25,7 +25,6 @@ if (toggle) {
 
 
 
-// Bootstrap mobile navigation
 
 const navItems = document.getElementById("navbarSupportedContent");
 const menuToggle = document.querySelector(".navbar-toggler");
@@ -38,6 +37,7 @@ if (navItems && menuToggle) {
     });
 
     // Close menu when clicking a navigation link
+
     navItems.addEventListener("click", function (event) {
 
         const link = event.target.closest(".nav-link");
@@ -49,6 +49,7 @@ if (navItems && menuToggle) {
     });
 
     // Close menu when clicking outside
+
     document.addEventListener("click", function (event) {
 
         const isMenuOpen = navItems.classList.contains("show");
