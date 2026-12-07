@@ -101,8 +101,8 @@ section {
 
 .dp {
     object-fit: contain; 
-    border-bottom-left-radius: 30%;
-    border-top-right-radius: 30%;
+    border-radius: 30%; 
+
 
 }
 
@@ -232,3 +232,4 @@ body.dark-mode footer {
     color: white;
     border-top: 1px solid whitesmoke;
 }
+
